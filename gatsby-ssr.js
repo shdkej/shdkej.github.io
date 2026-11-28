@@ -10,3 +10,5 @@ exports.onRenderBody = ({ setBodyAttributes }, pluginOptions) => {
 //exports.wrapPageElement = ({ element, props }) => {
 //    return <Layout {...props}>{element}</Layout>
 //}
+
+exports.wrapPageElement = require("./src/components/page-with-analytics").wrapPageElement
