@@ -69,6 +69,15 @@ tags: fundamental
 	- 서비스로 제공되는 소프트웨어들
 	- 최소한 이중화가 되도록 해야한다
 
+#### 변경하기 쉬운 것과 어려운 것
+- 인스턴스 타입
+- DB
+- Standalone 이다가 HA
+- stateless <-> stateful
+- 계약이 생긴 인터페이스
+- 레디스, dynamodb
+- CIDR - 크게 잡으면 환경분리가 어렵고 작게 잡으면 확장이 어렵다
+- egress 조절 - NAT는 비싸다(외부와의 연결)
 
 ## Check Point
 프로젝트 전 한번씩 점검하기

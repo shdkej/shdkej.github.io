@@ -8,7 +8,7 @@ tags: deep_knowledge
 
 ![study_ai](../img/F4fl0tfacAAt-8z.jpeg.jpg)
 
-## AI, 머신러닝, 딥러닝 ?
+## AI, 머신러닝, 딥러닝 구분
 - AI
 	- 머신러닝
 	- 모델
@@ -22,8 +22,7 @@ tags: deep_knowledge
 	- Vector Store
 	- MCP
 	- Agent
-
-AI > ML > DL
+- AI > ML > DL
 
 Programming
 - Algorithm + Data => Result
@@ -314,6 +313,13 @@ generative pre-trained transformer
 	- 작은 태스크 단위로 하나하나씩
 	- 각 진행 상황과 생각을 항상 출력해서 확인할 수 있게 해줘
 
+#### 클로드
+- ~~claude가 heartbeat로 계속 보고 처리한다~~
+- claude에 /schedule 이라는게 생겼고 최소 1시간 간격으로 클라우드에서 크론 돌려준다. 여기서 관제탑처럼 보고 실제 작업은 데스크탑에서 처리
+	- 이건 정각에 딱 처리되는건 아님
+- 클라우드에서 텔레그램 발송이 안되서 github action으로 뺌
+	- 이건 차차 간소화 확인 필요
+
 #### 활용법
 
 독학 도와주는 AI 프레임워크 ALTER
@@ -342,20 +348,6 @@ generative pre-trained transformer
 리서치 프로세스
 - 위키 확인
 - 딥 리서치 스킬
-
-#### 아스트로
-- 메모리 정리
-- 불필요 파일 정리
-- 인피니티 정리
-- 오픈클로 폴더 정리
-- 후킹되는 쓰레드 자동화
-- 3D 웹
-- 인피니티와 연계 및 최적화
-- 그래도 그래픽이나 사양필요한건 안될텐데
-	- 지피유 활용 영상제작
-	- 맥 활용 음성 생성 파이프라인 가동 컴퓨터유즈
-- 현재 인피니티 플로우는 크게 잡혔고 결과물 퀄리티가 다음 관문인데 이건 아스트라 쓰면 될 거 같다
-	- 같은 앱 다시 만들어보고 그 다음 실험은 컨텐츠 실험으로 가야할 듯
 
 
 ## 문서, 메모리, 벡터
