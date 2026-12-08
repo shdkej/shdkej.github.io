@@ -58,7 +58,7 @@ invented.
 
 파이썬, javascript 같은 인터프리터 언어도 동작이 다르다.
 
-[[Data_Structure]]
+[[Data]]
 
 #### memory management
 
