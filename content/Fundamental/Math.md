@@ -1,5 +1,5 @@
 ---
-title: Math
+title: 🧑‍🔬 Math
 summary: Math, Physics, Electronics
 date: 2020-05-07 20:58:03 +0100
 updated: 2025-07-31 00:05:19
