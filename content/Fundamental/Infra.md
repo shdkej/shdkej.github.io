@@ -1,5 +1,5 @@
 ---
-title: Infra
+title: 🌏 Infra
 summary:
 date: 2025-05-06 19:57:59 +0100
 updated: 2026-05-30 11:54:33

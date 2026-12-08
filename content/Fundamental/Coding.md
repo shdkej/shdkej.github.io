@@ -1,5 +1,5 @@
 ---
-title: 코딩
+title: 🧑‍💻 코딩
 summary: Coding Convention, Design Principle
 date: 2020-03-16 21:13:05 +0100
 updated: 2026-06-24 08:44:51
