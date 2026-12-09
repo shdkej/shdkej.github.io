@@ -320,6 +320,16 @@ KL의 파일들 중 에이전트위키에 반영된거랑 아닌거 한 페이�
 	- 지금은 전체 프로세스 단위로 태스크가 짜여졌는데 그게 아니라 작업 단위로 전체 프로세스가 돌아서 작은 하나의 사이클이 계속 반복적으로 돌려야함
 - 좀 더 진취적으로 새로운 툴들이나 적합한 도구들을 찾아주면 좋겠다. Remotion이나 mapbox를 알려줬지만 해보고 안되면 더 나은 대안이 있으면 해도 됨
 
+#### 게리 탄 조쉬 뉴스레터
+**YC 파트너들이 창업자의 야망을 한 단계 끌어올릴 때 쓰는 화법이 눈에 보이는 겁니다.**
+**에이전트가 주어진 작업에 대해 어떤 100만 토큰을 머릿속에 담고 있어야 하는지를 알게 해 주는 겁니다.**
+요청 하나에 100만 토큰이든 80만 토큰이든 넣어 달라고 하고, 그게 soul.md(에이전트의 정체성과 배경 지식을 담아 두는 파일)에 들어가 있게 만드는 거죠.
+**작업을 그냥 하는 데서 끝내지 않고 스킬로 만들게 됩니다.** 힘을 쏟아 뭔가 하나를 해낸 다음, 그걸 마크다운 파일 더하기 코드 더하기 테스트로 바꿔서 재사용할 수 있게 만들고 크론잡(정해진 시간마다 자동으로 실행되는 작업)에 걸어 두는 거예요.
+
+gstack is a process, not a collection of tools. The skills run in the order a sprint runs:
+Think → Plan → Build → Review → Test → Ship → Reflect Each skill feeds into the next. /office-hours writes a design doc that /plan-ceo-review reads. /plan-eng- review writes a test plan that /qa picks up. / review catches bugs that /ship verifies are fixed. Nothing falls
+through the cracks because every step knows what came before it.
+
 #### 시스템
 
 하루 4시간 일하고 5년 안에 10억 벌기
