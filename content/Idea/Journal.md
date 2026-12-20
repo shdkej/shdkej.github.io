@@ -2,7 +2,7 @@
 title: Journal
 summary: Let's make the results every day.
 date: 2020-04-02 08:55:34 +0100
-updated: 2026-07-04 23:02:35
+updated: 2026-12-20 16:59:40
 tags: idea
 ---
 
@@ -52,6 +52,11 @@ tags: idea
 - [[2025-Archive]]
 - [[Curiosity]]
 
+#### 글을 누구에게 쓸 것인가
+나에게 쓸 것인가 (최초의도), 독자를 상정해서 쓸 것인가.
+사람들에게 읽히는 글이 되어야 나에게도 읽히는 글이 되지 않을까
+현재는 나조차 잘 읽히지 않는다.
+최초 의도에는 그림을 만들기 위한 것이었다. 나의 위키인데, 
 
 ## Writing technique
 
