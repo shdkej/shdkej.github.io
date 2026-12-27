@@ -6,6 +6,29 @@ updated: 2026-05-31 01:43:44
 tags: fundamental
 ---
 
+#### 내 정보가 있는 곳
+- 옵시디언
+- 깃헙
+- 구글드라이브
+- 피그마
+- 노션
+- 슬랙
+- 메모
+
+문서 관리
+- 옵시디언 내 노트
+- knowledge lab
+- Agent wiki
+- Prompt archive
+- [x] Prompt archive랑 내 노트를 kl에 어떻게 녹이지 ✅ 2026-09-03
+
+관리서비스
+- 포스트호그
+- 리니어
+- 그라파나
+- 오픈클로
+- 쿠버네티스
+
 #### 사용 툴 정리 (빈도순)
 - obsidian
 - tailscale

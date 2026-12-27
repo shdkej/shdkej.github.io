@@ -545,5 +545,3 @@ product build in one day. design to deploy
 
 #### 제품 체크리스트
 1. 가치
-
-## 기타
