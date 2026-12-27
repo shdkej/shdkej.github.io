@@ -240,7 +240,7 @@ bold는 헤더에 쓰이고 있으니 진짜 볼드로 강조한 내용은 하�
 - by john grib for vimwiki to blog
 - ohtani for mandarart table
 
-![mandarart](../img/ohtani.gif)
+![mandarart](ohtani.gif)
 
 ## 번역
 

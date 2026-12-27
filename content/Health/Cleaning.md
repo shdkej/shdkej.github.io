@@ -8,7 +8,7 @@ tags: health
 
 ## 정리 정돈 미니멀
 
-![출처:디터람스 다큐멘터리(유튜브)](../img/lessbutbetter.png)
+![출처:디터람스 다큐멘터리(유튜브)](lessbutbetter.png)
 
 아끼려고 집착하지 말고
 모으려고 집착하지 말고

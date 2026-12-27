@@ -837,7 +837,7 @@ if main function too short. it finish without running goroutine. so time.Sleep n
 
 ServeHTTP와 핸들러에 대한 이해
 
-![http](../img/http.svg)
+![http](http.svg)
 
 mux = multiplexer
 

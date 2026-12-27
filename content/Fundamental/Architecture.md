@@ -667,7 +667,7 @@ monolith와 구분되는 microservice의 특징은 각 서비스가 개별 데�
 
 
 #### architecture process organization
-![successtriangle](../img/successtriangle.png)
+![successtriangle](successtriangle.png)
 출처: https://kihoonkim.github.io/2018/03/25/Microservices%20Architecture/first-msa-retro/
 
 #### When many people come to site. how to keep working server

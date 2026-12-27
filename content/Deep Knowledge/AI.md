@@ -17,7 +17,7 @@ MECE하게 AI에게 맡길 일을 구분한다면, 가역적/비가역적, 자�
 | 비가역적 | 메일 발송, 정기 결제 대조                               | 비즈니스 방향 전환     |
 
 
-![study_ai](../img/F4fl0tfacAAt-8z.jpeg.jpg)
+![study_ai](F4fl0tfacAAt-8z.jpeg.jpg)
 
 
 ## 에이전트 네이티브

@@ -6,7 +6,7 @@ updated: 2026-05-30 07:42:06
 tags: deep_knowledge
 ---
 
-![observability](../img/observability.jpg)
+![observability](observability.jpg)
 
 #### 중요한 포인트
 - urgent

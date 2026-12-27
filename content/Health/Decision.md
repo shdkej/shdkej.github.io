@@ -8,7 +8,7 @@ tags: health
 
 ## 선택, 고민에 대하여
 
-![decision](../img/Fo7bVw0aAAACI4F.png)
+![decision](Fo7bVw0aAAACI4F.png)
 
 ## 요약
 - 선택지를 3개로 줄인다

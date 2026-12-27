@@ -18,7 +18,7 @@ tags: idea
 * [2019](2019.md)
 * [2012](2012.md)
 
-![graph](../img/graph.png)
+![graph](graph.png)
 
 #### 목차
 질문이 생기면 그 질문을 맨 위에 적는다. 그것이 인덱스가 된다

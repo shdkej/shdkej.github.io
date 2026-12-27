@@ -6,7 +6,7 @@ updated: 2026-06-16 08:40:06
 tags: health
 ---
 
-![health_house](../img/health_house.png)
+![health_house](health_house.png)
 
 
 ## Health 건강 위생
