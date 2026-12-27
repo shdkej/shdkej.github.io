@@ -2,8 +2,8 @@
 title: Collected Data
 summary: Stack
 date: 2020-10-25 12:56:12 +0100
-updated: 2026-06-29 09:24:58
-tags: meta
+updated: 2026-12-28 06:02:37 +0900
+tags: integration
 ---
 
 ## 내가 생각하는 가치란
@@ -21,7 +21,7 @@ tags: meta
 - 통합
 - 소통
 - 사람
-- 건강 - 
+- 건강 -
 - 생각 - 여행지마그넷
 - 메타 - 메타몽
 
@@ -111,7 +111,7 @@ tags: meta
 - 멍청해보이는 것을 두려워 하지 말자
 
 성장🌲(프랙탈, 복잡성, 나무와 숲, 자연)
-- 30 40대에 도전하는 삶을 살수있는 환경을 가지도록 20대를 보내고 싶다 
+- 30 40대에 도전하는 삶을 살수있는 환경을 가지도록 20대를 보내고 싶다
 	- 20대가 끝나가는 지금. 30대에 도전 할 수 있는가? 아직 중반까지는 20대와 차이가 없을 것 같다.
 - 기본은 몸에 익어야 한다
 - 경험을 찾는다
@@ -219,10 +219,10 @@ tags: meta
 
 #### 조크
 
-말이 해를 보면  
+말이 해를 보면
 그냥 해본 말이에요..
 
-혀가 거짓말을 하면  
+혀가 거짓말을 하면
 전혀 아닌데요?
 
 부엉이가 헤엄칠 때 어케 하는지
@@ -303,14 +303,14 @@ tags: meta
 
 #### 한쪽이 독점해서 대체제가 힘을 못쓰는 경우
 
-카카오톡?  
-spc?  
+카카오톡?
+spc?
 유튜브?
 
 #### 신우석 감독 인터뷰
 
-[https://publy.co/content/2711?fr=chapter-text](https://publy.co/content/2711?fr=chapter-text)  
-기존의 생태계를 따르지 않은 예제  
+[https://publy.co/content/2711?fr=chapter-text](https://publy.co/content/2711?fr=chapter-text)
+기존의 생태계를 따르지 않은 예제
 그렇지만 영상매체라는 것의 생태계에는 접해있다
 #collection [[Standard]]
 
@@ -601,7 +601,7 @@ doWorking
 
 #### facebook 설치 시 가입할 커뮤니티
 
-- [ ] https://www.facebook.com/groups/earlyddorai/ ⏬ 
+- [ ] https://www.facebook.com/groups/earlyddorai/ ⏬
       awskrug
       opentutorials
       ...

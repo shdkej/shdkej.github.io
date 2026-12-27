@@ -2,8 +2,8 @@
 title: Linux, GIT, ETC
 summary: fundamental tool
 date: 2020-05-06 19:57:59 +0100
-updated: 2026-05-31 01:43:44
-tags: fundamental
+updated: 2026-12-28 06:02:57 +0900
+tags: integration
 ---
 
 #### 내 정보가 있는 곳

@@ -2,8 +2,8 @@
 title: 🌏 Infra
 summary:
 date: 2025-05-06 19:57:59 +0100
-updated: 2026-05-30 11:54:33
-tags: deep_knowledge
+updated: 2026-12-28 06:05:02 +0900
+tags: fundamental
 ---
 # DevOps
 
@@ -1046,7 +1046,7 @@ GPT도 동일하게 말해준다. 지속실행이 어렵고, 사용자가 많아
 
 그래서 fargate를 쓰는게 대안이고 redis pub/sub도 써서 메시지 브로드캐스팅용으로 쓰기를 제안한다
 
-데이터베이스는 
+데이터베이스는
 - 실시간 메시지 전송은 Elasticache
 - 채팅 로그 단순 저장은 DynamoDB, (유저 정보도 여기 저장하지 못할 이유가 없다)
 - 채팅방/유저 데이터 관리는 RDS
@@ -1501,7 +1501,7 @@ redis cluster로 stateless하게 웹소켓용으로 썼고 좋아보임
 	- 서브넷이 nat 만 열려있어서 그렇다. igw 연결 시켜줘야 했음.
 	- 근데 db-public을 만드는 방향으로 가야함
 - IAM
-	- IAM 적용에는 시간이 걸린다 #infra 
+	- IAM 적용에는 시간이 걸린다 #infra
 
 #### 인프라
 * eks를 주로 쓰는데 소문자로 아이디 랜덤 생성된다
@@ -1573,7 +1573,7 @@ redis cluster로 stateless하게 웹소켓용으로 썼고 좋아보임
 	- output 은 모듈 외부에서 값 받아쓸 때 사용 가능
 
 #### 시스템 버전 업데이트 어떻게 할 것인가
-#infra 
+#infra
 ec2, rds 업데이트
 stg-eks 는 terraform
 rds 는 aws console에서 수정 눌러서 업데이트
@@ -1591,7 +1591,7 @@ ELB는 가지고 있는 큐가 1024개 제한이 있다
 	- 이미지 이름은 인스턴스 이름 + BACKUP-날짜
 	- 운영에서는 재부팅 안 함을 활성화
 	- AMI 에 생성됨, 볼륨 생성됨, 스냅샷 생성됨
-- 시연은 JUMPSERVER를 이용해서 접속해서 했음 
+- 시연은 JUMPSERVER를 이용해서 접속해서 했음
 	- (근데 끊어져서 서버가 뻑난적이 있음. 접속이 끊어지면 안됨)
 - os 확인 - centos
 - sudo yum update -x docker* (docker 관련 리소스는 업데이트 안함)
@@ -1658,7 +1658,7 @@ argocd에서 kubernetes namespace를 바꿀 때 ingress가 안지워지면 새�
 	- base64 디코딩
 	- json 형식으로 변환
 stderr, stdout 일 때 처리를 다르게 해줘야 하나..
-#infra 
+#infra
 
 ---
 
@@ -1674,7 +1674,7 @@ stderr, stdout 일 때 처리를 다르게 해줘야 하나..
 - 레디스 elasticache 버전이랑 클라이언트 버전 맞춰주기
 - 디비나 레디스같은 건 인바운드 열어줘야 할 수 있으니 확인
 - 하이브리스도 레디스에 로그인 세션 저장해서 사용중
-- aws cni 
+- aws cni
 	- container network interface
 	- eks 가 아닌 기본 쿠버네티스를 띄울 때는 calico 등을 썼었는데 그것의 aws 버전
 - 모니터링 테라폼 켤 때 aws cni 에서 ip 할당 안되는 에러 발생
@@ -1729,12 +1729,12 @@ stderr, stdout 일 때 처리를 다르게 해줘야 하나..
 	- terraform
 	- lb controller
 - 설치 순서
-	1. argo, ingress, prometheus, kop 리소스, 모니터링 
+	1. argo, ingress, prometheus, kop 리소스, 모니터링
 	2. kop 리소스 -> hasura, admin-api, api, cms, web,
 		- argo가 ingress-internal 에 설치되니까
 		- ingress-internal 먼저 설치하고 argo 설치
 			- depends_on
-		- eks cluster 8분 30초 
+		- eks cluster 8분 30초
 		- ingress 생성 시 lb 이름 32글자 넘으면 안됨
 		- argocd
 			- repository 연결 수동
@@ -2829,12 +2829,12 @@ Volume2가 꺼졌다가 켜지면 동기화가 어떻게 되는지?
 
 ```bash
 
-containers: 
-- name: node-app 
-  image: your-pm2-image:latest 
-  lifecycle: 
-    preStop: 
-      exec: # 중요: 네트워크 전파를 위해 10초 대기 
+containers:
+- name: node-app
+  image: your-pm2-image:latest
+  lifecycle:
+    preStop:
+      exec: # 중요: 네트워크 전파를 위해 10초 대기
         command: ["sh", "-c", "sleep 10"]
 
 
@@ -2858,7 +2858,7 @@ CPU 사용량 많은 노드 혹은 파드를 찾기
 k top node --sort-by=cpu
 ```
 
-Taint가 없는 Node의 개수를 파일로 저장  
+Taint가 없는 Node의 개수를 파일로 저장
 ```
 k get node -o custom-columns=NAME:.metadata.name,TAINTS:.spec.taints --no-header | grep -w "none" | wc -l > file.txt
 ```
