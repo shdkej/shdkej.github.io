@@ -101,13 +101,18 @@ def blob_id(data):
     return hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()
 
 
+def page_slug(name):
+    path = Path(name)
+    slug = path.parent.name if path.stem.lower() == "index" else path.stem
+    return unicodedata.normalize("NFC", slug).casefold()
+
+
 def check_pages(paths):
     slugs = {}
     for name in paths:
         if not name.lower().endswith(".md"):
             continue
-        path = Path(name)
-        slug = unicodedata.normalize("NFC", path.parent.name if path.stem.lower() == "index" else path.stem).casefold()
+        slug = page_slug(name)
         if slug in slugs and slugs[slug] != name:
             raise ValueError(f"공개 URL이 같은 노트가 있습니다: {slugs[slug]}, {name}")
         slugs[slug] = name
@@ -115,7 +120,7 @@ def check_pages(paths):
 
 def plan(notes, entries, previous, allow_initial, delete_months):
     changes = {}
-    baseline = previous.copy()
+    baseline = {name: blob for name, blob in previous.items() if name in notes or name in entries}
     conflicts = []
     for name, data in sorted(notes.items()):
         current = blob_id(data)
@@ -132,6 +137,16 @@ def plan(notes, entries, previous, allow_initial, delete_months):
             baseline[name] = current
         else:
             conflicts.append(name)
+    # A synced note that left the vault while a new path took over its page URL was moved.
+    added = {page_slug(name) for name in notes if name not in entries}
+    for name in sorted(entries):
+        if name in notes or name not in previous or not name.lower().endswith(".md") or page_slug(name) not in added:
+            continue
+        if entries[name][1] != previous[name]:
+            conflicts.append(name)  # Git edited the old path. Deleting it would lose that edit.
+            continue
+        changes[name] = None
+        baseline.pop(name, None)
     for month in delete_months:
         if not MONTH.fullmatch(month):
             raise ValueError("--delete-month의 형식은 YYYY-MM입니다.")

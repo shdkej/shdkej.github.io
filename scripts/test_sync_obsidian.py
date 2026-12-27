@@ -30,6 +30,34 @@ class SyncTests(unittest.TestCase):
         self.assertEqual(changes, {"2026-12.md": None})
         self.assertNotIn("2026-12.md", saved)
 
+    def test_moved_note_replaces_old_path(self):
+        old = blob_id(b"old")
+        remote = {"Health/A.md": ("100644", old), "Idea/B.md": ("100644", old)}
+        baseline = {"Health/A.md": old, "Idea/B.md": old}
+        for data in (b"old", b"moved and edited"):
+            changes, saved = plan({"Idea/A.md": data}, remote, baseline, False, [])
+            self.assertEqual(changes, {"Idea/A.md": data, "Health/A.md": None})
+            self.assertEqual(saved, {"Idea/A.md": blob_id(data), "Idea/B.md": old})
+
+    def test_move_keeps_git_edits_and_real_duplicates(self):
+        old = blob_id(b"old")
+        with self.assertRaisesRegex(ValueError, "Git.*Health/A.md"):
+            plan({"Idea/A.md": b"old"}, {"Health/A.md": ("100644", "edited")}, {"Health/A.md": old}, False, [])
+        remote = {"Health/A.md": ("100644", old)}
+        with self.assertRaisesRegex(ValueError, "URL"):
+            plan({"Idea/A.md": b"old", "Health/A.md": b"old"}, remote, {"Health/A.md": old}, False, [])
+        with self.assertRaisesRegex(ValueError, "URL"):
+            plan({"Idea/A.md": b"old"}, remote, {}, False, [])
+
+    def test_move_back_after_interrupted_state_save(self):
+        old = blob_id(b"old")
+        stale = {"Health/A.md": old}
+        moved = {"Idea/A.md": ("100644", old)}
+        changes, saved = plan({"Idea/A.md": b"old"}, moved, stale, False, [])
+        self.assertEqual((changes, saved), ({}, {"Idea/A.md": old}))
+        changes, saved = plan({"Health/A.md": b"old"}, moved, saved, False, [])
+        self.assertEqual(changes, {"Health/A.md": b"old", "Idea/A.md": None})
+
     def test_conflicting_slug_and_server_deletion(self):
         with self.assertRaisesRegex(ValueError, "URL"):
             plan({"Idea/ai.md": b"new"}, {"Human/AI.md": ("100644", "old")}, {}, True, [])
