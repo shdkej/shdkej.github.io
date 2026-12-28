@@ -176,6 +176,16 @@ tags: integration
 
 - [What are those system fonts?](https://css-tricks.com/snippets/css/system-font-stack/)
 
+- [x] 제목용 폰트 4개 다운받고 세팅하기(나)
+	- 명조(진지): 조선일보명조체 (https://event.chosun.com/100/100font.html?ref=noonnu.cc) - 자막용. 쓰려면 한 줄로 길게
+	- 세리프(우아): 우아한세리프체 (https://www.peartype.kr/#font-grace) - 제목용
+	- 세리프(귀여움):
+	- 고딕(경쾌): 태나다체 (https://blog.naver.com/tenada/222849825644) - 굵게, 제목용
+	- 고딕(제목용): 느림보고딕 (https://nyangmanfont.tistory.com/3?ref=noonnu.cc) 
+	- 고딕(단정): 프리텐다드 - 자막용
+	- 고딕(키치함): 감다살체 (https://bydisset.com/fonts/gamdasal?ref=noonnu.cc#font-files) - 자막용
+
+
 ## Darkmode
 
 - Don't use a perfect black
